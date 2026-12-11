@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "timezone": "Asia/Shanghai",
+  "weekly_reminder_start": {
+    "weekday": 5,
+    "hour": 14,
+    "minute": 0
+  },
+  "cards": [
+    {
+      "card_id": "daily:2026-12-10:AI_Professor:方向复盘",
+      "type": "daily",
+      "date": "2026-12-10",
+      "iso_week": "2026-W50",
+      "project": "AI_Professor",
+      "topic": "方向复盘",
+      "png_path": "2026/12/10/1827-AI_Professor-方向复盘.png",
+      "md_path": "_meta/cards/2026/12/10/1827-AI_Professor-方向复盘.md",
+      "summary_one_liner": "废止旧重型计划，确立最晚2027.06涨薪跳槽的面试驱动闭环、AI写代码/人控设计与选型分工，以及Harness/AAC/属性测试/Colab算力认知。",
+      "created_at": "2026-12-10T18:27:00+08:00",
+      "updated_at": "2026-12-11T11:48:00+08:00",
+      "revision": 2
+    }
+  ],
+  "weekly_reviews": {
+    "2026-W50": {
+      "status": "pending",
+      "card_id": null,
+      "source_cards": [
+        "daily:2026-12-10:AI_Professor:方向复盘"
+      ],
+      "updated_at": "2026-12-11T11:48:00+08:00"
+    }
+  }
+}
